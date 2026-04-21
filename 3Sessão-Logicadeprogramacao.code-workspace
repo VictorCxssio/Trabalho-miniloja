@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../Documents/Js/3Sessão-Logicadeprogramacao"
+		},
+		{
+			"path": "../../Desktop/modelo"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "modelo"
+	}
+}
